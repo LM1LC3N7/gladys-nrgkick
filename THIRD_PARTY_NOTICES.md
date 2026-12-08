@@ -50,5 +50,4 @@ nrgkick-api; their values are made up.
 - The transport (`src/nrgkick/http.js`), the publisher and the command rules
   follow gladys-peblar (<https://github.com/LM1LC3N7/gladys-peblar>).
 
-NRGkick is a trademark of DiniTech GmbH. This project is not affiliated with,
-endorsed by or supported by DiniTech.
+NRGkick and its logo are trademarks of DiniTech GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by DiniTech GmbH.

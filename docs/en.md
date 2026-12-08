@@ -159,3 +159,5 @@ Port of [nrgkick-api](https://github.com/andijakl/nrgkick-api) (Andreas
 Jakl, MIT, version 1.8.1), the library of Home Assistant's NRGkick
 integration. Index guard taken from the P1 Monitor integration. Apache-2.0
 license.
+
+NRGkick and its logo are trademarks of DiniTech GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by DiniTech GmbH.

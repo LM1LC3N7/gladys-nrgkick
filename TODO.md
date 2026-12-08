@@ -73,6 +73,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (EN version with slogan, black SVG) from the header of https://nrgkick.com/en/; owner DiniTech GmbH read in https://nrgkick.com/impressum/ (AGB: no logo rule).
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-nrgkick:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

@@ -172,3 +172,5 @@ Portage de [nrgkick-api](https://github.com/andijakl/nrgkick-api) (Andreas
 Jakl, MIT, version 1.8.1), la bibliothèque de l'intégration NRGkick de Home
 Assistant. Garde de l'index reprise de l'intégration P1 Monitor. Licence
 Apache-2.0.
+
+NRGkick et son logo sont des marques de DiniTech GmbH. Cette intégration est non officielle, sans lien avec DiniTech GmbH ni approuvée par DiniTech GmbH.
